@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CREDIFY - Profile</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="calculate.html">Calculate Score</a>
+    <a href="profile.html">Profile</a>
+    <a href="brands.html">For Brands</a>
+    <a href="about.html">About Us</a>
+  </nav>
+</header>
+
+<div class="container">
+  <h2>Your Profile</h2>
+  <div class="card">
+    <img src="https://via.placeholder.com/150" class="avatar" alt="Profile picture">
+    <h3>John Doe</h3>
+    <p>Fashion Creator · 45K Instagram followers</p>
+    <p>Score: 742 / 1000 (Pro)</p>
+    <button id="verifyBtn">Request Verification</button>
+  </div>
+</div>
+
+<div class="container">
+  <a class="nav-btn" href="calculate.html">← Previous</a>
+  <a class="nav-btn" href="brands.html">Next →</a>
+</div>
+
+<!-- Custom Modal -->
+<div id="verifyModal" class="modal">
+  <div class="modal-content">
+    <h3>Request Verification</h3>
+    <p>Do you want to request verification? This will notify our review team.</p>
+    <div class="modal-actions">
+      <button class="nav-btn" id="confirmVerify">Yes, Request</button>
+      <button class="nav-btn" id="cancelVerify" style="background:#ccc;color:#000;">Cancel</button>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <p>&copy; 2025 CREDIFY</p>
+</footer>
+
+<script src="profile.js"></script>
+</body>
+</html>
